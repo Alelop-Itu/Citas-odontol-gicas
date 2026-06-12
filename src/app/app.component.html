@@ -1,18 +1,1 @@
-
-<div class="main-container">
-  <h1>Registro de Visitas - Clínica Dental</h1>
-
-  <form (submit)="registrar()">
-    <input [(ngModel)]="visita.nombre" name="nombre" placeholder="Nombre del paciente" required>
-    <input [(ngModel)]="visita.motivo" name="motivo" placeholder="Motivo de la visita" required>
-    <input type="date" [(ngModel)]="visita.fecha" name="fecha" required>
-    <button type="submit">Guardar Visita</button>
-
-  </form>
-
-  <a routerLink="/citas">Ver todas las citas</a>
- 
-
-  <router-outlet> </router-outlet>
-
-</div>
+<router-outlet></router-outlet>

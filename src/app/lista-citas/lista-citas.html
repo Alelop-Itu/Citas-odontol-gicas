@@ -1,9 +1,12 @@
 <div class="lista-container">
   <h2>Citas Agendadas</h2>
+  
   <div class="card" *ngFor="let v of visitas">
     <strong>{{v.nombre}}</strong>
     <p>{{v.motivo}}</p>
-    <small>{{v.fecha | date}}</small>
+    <small>Fecha: {{v.fecha | date:'mediumDate'}}</small>
   </div>
+
+  <br>
   <a routerLink="/">Volver al registro</a>
 </div>
