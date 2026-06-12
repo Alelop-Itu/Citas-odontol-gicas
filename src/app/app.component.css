@@ -1,11 +1,11 @@
-/* Cambia h1 por esto para que sea más específico */
+
 .main-container h1 {
   color: #007bff;
   text-align: center;
   font-family: Arial, sans-serif;
 }
 
-/* Asegúrate de que el contenedor tenga una clase en tu HTML */
+
 .main-container {
   max-width: 600px;
   margin: 40px auto;
@@ -15,7 +15,7 @@
   border-radius: 15px;
 }
 
-/* Estilo para el formulario */
+
 .main-container form {
   display: flex;
   flex-direction: column;
